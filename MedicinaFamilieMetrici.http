@@ -1,0 +1,6 @@
+@MedicinaFamilieMetrici_HostAddress = http://localhost:5241
+
+GET {{MedicinaFamilieMetrici_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

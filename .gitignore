@@ -1,0 +1,55 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build outputs
+bin/
+obj/
+**/bin/
+**/obj/
+
+# Test results & coverage
+TestResults/
+coverage/
+coverage.opencover.xml
+TestResults/coverage-report/
+
+# Publish & artifacts
+publish/
+artifacts/
+
+# NuGet packages & outputs
+*.nupkg
+*.snupkg
+packages/
+.nuget/
+project.assets.json
+project.lock.json
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+
+# Node (client-app)
+client-app/node_modules/
+client-app/dist/
+client-app/build/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# User secrets / local settings
+secrets.json
+appsettings.*.Local.json
+
+# Misc
+*.cache
+*.vsix
